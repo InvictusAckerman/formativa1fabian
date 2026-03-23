@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Variedades</string>
+    <string name="texto_boton">Cambiar mensaje</string>
+    <string name="texto_nro1">Número 1</string>
+    <string name="texto_nro2">Número 2</string>
+    <string name="boton_suma">SUMAR</string>
+    <string name="boton_resta">RESTAR</string>
+    <string name="hint_número">Digite el número</string>
+    <string name="texto_usuario">Usuario</string>
+    <string name="texto_clave">Clave</string>
+    <string name="boton_ingresar">INGRESAR</string>
+    <string name="texto_registrar">REGISTRAR</string>
+    <string name="boton_matematicas">MATEMATICAS</string>
+    <string name="boton_geometria">GEOMETRÍA</string>
+    <string name="boton_fisica">FISICA</string>
+    <string name="boton_estadistica">ESTADISTICA</string>
+    <string name="boton_multiplicar">MULTIPLICAR</string>
+    <string name="boton_dividir">DIVIDIR</string>
+
+    <!-- Physics Strings -->
+    <string name="hint_v_inicial">Velocidad inicial (v0)</string>
+    <string name="hint_aceleracion">Aceleración (a)</string>
+    <string name="hint_tiempo">Tiempo (t)</string>
+    <string name="boton_calcular_vf">CALCULAR VF</string>
+    <string name="resultado_vf">Velocidad Final: </string>
+
+    <!-- Geometry Strings -->
+    <string name="hint_punto_x">Punto X</string>
+    <string name="hint_punto_y">Punto Y</string>
+    <string name="boton_calcular_distancia">CALCULAR DISTANCIA</string>
+    <string name="resultado_distancia">Distancia al origen: </string>
+
+    <!-- Statistics Strings -->
+    <string name="hint_datos">Datos (ej: 5,2,8,1)</string>
+    <string name="boton_ordenar">ORDENAR</string>
+    <string name="resultado_ordenado">Resultado ordenado: </string>
+</resources>
